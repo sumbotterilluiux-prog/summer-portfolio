@@ -5,8 +5,8 @@ import { useEffect, useState } from "react";
 
 const heroImages: Record<string, { light: string; dark: string }> = {
   "orchid-b": {
-    light: "/images/case-studies/orchidb/orchidb_hero_image_light.png",
-    dark: "/images/case-studies/orchidb/orchidb_hero_image_dark.png",
+    light: "/images/case-studies/orchidb/orchidb-hero.png",
+    dark: "/images/case-studies/orchidb/orchidb-hero.png",
   },
   "sustainable-trades": {
     light: "/images/case-studies/sustainable_trades/sustainable_hero_light.png",

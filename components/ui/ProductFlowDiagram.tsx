@@ -19,12 +19,12 @@ const themeColors: Record<string, { light: { primary: string; secondary: string 
   },
   "orchid-b": {
     light: {
-      primary: "#7A5C7D",   // dusty purple
-      secondary: "#D2CDEF", // light lavender
+      primary: "#6F44A7",   // blue-violet
+      secondary: "#E3DAF6", // soft violet tint
     },
     dark: {
-      primary: "#C6B8CC",   // dusty purple dark
-      secondary: "#7A5C7D", // darker purple
+      primary: "#BFA3EB",   // blue-violet dark
+      secondary: "#503D71", // deep violet tint
     },
   },
   "fop-user-research": {

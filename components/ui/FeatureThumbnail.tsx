@@ -11,6 +11,10 @@ export function FeatureThumbnail({
   caption,
   contain = false,
   zoomable = false,
+  card = false,
+  ratio = 16 / 10,
+  highlight,
+  imageRadius,
 }: {
   src: string;
   srcDark?: string;
@@ -18,6 +22,24 @@ export function FeatureThumbnail({
   caption?: string;
   contain?: boolean;
   zoomable?: boolean;
+  /**
+   * Present the image on a padded card styled like the outcome metric cards.
+   * The image is only scaled to fit (never cropped or recoloured); the card
+   * supplies the light/dark background.
+   */
+  card?: boolean;
+  /** Card only: the image's width / height, so a highlight can be placed on it. */
+  ratio?: number;
+  /**
+   * Card only: outline drawn over part of the image (page styling, the image
+   * file is untouched). Values are percentages of the image's width/height.
+   */
+  highlight?: { left: number; top: number; width: number; height: number };
+  /**
+   * Card only: round the image's corners on the page, as a percentage of its
+   * width (for frames exported with square corners). The file is untouched.
+   */
+  imageRadius?: number;
 }) {
   const [isDark, setIsDark] = useState(false);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
@@ -51,21 +73,55 @@ export function FeatureThumbnail({
     <>
       <figure className="not-prose my-6">
         <div
-          className={`w-full overflow-hidden rounded-lg border border-border bg-secondary ${contain ? "" : "aspect-[16/10]"} ${zoomable ? "cursor-zoom-in transition-transform hover:scale-[1.01]" : ""}`}
+          className={`w-full ${
+            card
+              ? "aspect-[16/10] rounded-2xl border border-border bg-secondary p-4 sm:p-8 lg:p-10"
+              : `overflow-hidden rounded-lg border border-border bg-secondary ${contain ? "" : "aspect-[16/10]"}`
+          } ${zoomable ? "cursor-zoom-in transition-transform hover:scale-[1.01]" : ""}`}
           onClick={handleClick}
           role={zoomable ? "button" : undefined}
           tabIndex={zoomable ? 0 : undefined}
           onKeyDown={zoomable ? (e) => e.key === "Enter" && handleClick() : undefined}
           aria-label={zoomable ? `Click to enlarge ${alt}` : undefined}
         >
-          <Image
-            src={imageSrc}
-            alt={alt}
-            width={1600}
-            height={1000}
-            className={`w-full ${contain ? "h-auto object-contain" : "h-full object-cover"}`}
-            loading="lazy"
-          />
+          {card ? (
+            // The image box takes the image's own shape (centred in the padded card),
+            // so highlight percentages line up with the picture at every size.
+            <div className="relative mx-auto h-full max-w-full" style={{ aspectRatio: ratio }}>
+              <Image
+                src={imageSrc}
+                alt={alt}
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1072px"
+                className="object-contain drop-shadow-[0_8px_24px_rgba(14,26,43,0.12)]"
+                // Horizontal radius is % of width, vertical % of height: scale the
+                // vertical value by the ratio so the corners stay circular.
+                style={imageRadius ? { borderRadius: `${imageRadius}% / ${imageRadius * ratio}%` } : undefined}
+                loading="lazy"
+              />
+              {highlight && (
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute rounded-[clamp(4px,1vw,12px)] border-2 border-case-accent shadow-[0_0_0_4px_hsl(var(--case-accent)/0.15)]"
+                  style={{
+                    left: `${highlight.left}%`,
+                    top: `${highlight.top}%`,
+                    width: `${highlight.width}%`,
+                    height: `${highlight.height}%`,
+                  }}
+                />
+              )}
+            </div>
+          ) : (
+            <Image
+              src={imageSrc}
+              alt={alt}
+              width={1600}
+              height={1000}
+              className={`w-full ${contain ? "h-auto object-contain" : "h-full object-cover"}`}
+              loading="lazy"
+            />
+          )}
         </div>
         {(caption || zoomable) && (
           <figcaption className="mt-2 text-center text-sm text-muted-foreground">

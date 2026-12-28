@@ -11,8 +11,8 @@ excerpt: "Built a centralized platform for small businesses to manage contractor
 confidential: false
 featured: false
 date: "2022-08-15"
-thumbnail: "/images/case-studies/orchidb/orchid_b_thumbnail_light.png"
-thumbnailDark: "/images/case-studies/orchidb/orchid_b_thumbnail_dark.png"
+thumbnail: "/images/case-studies/orchidb/orchidb-thumbnail.png"
+thumbnailDark: "/images/case-studies/orchidb/orchidb-thumbnail.png"
 ---
 
 ## Background
@@ -22,9 +22,9 @@ Orchid B is a business-focused web application designed to support companies thr
 ### The Problem
 
 <ProblemSection
-  src="/images/case-studies/orchidb/problem_illustration_light.png"
-  srcDark="/images/case-studies/orchidb/problem_illustration_dark.png"
-  alt="Illustration showing disconnected tools and manual processes for contractor management"
+  src="/images/case-studies/orchidb/problem-illustration-light.png"
+  srcDark="/images/case-studies/orchidb/problem-illustration-dark.png"
+  alt="Fragmented workflow: spreadsheets, email, invoicing and banking tools each have a broken link to a business owner managing 5 to 10+ contractors, who loses 8+ hours a week to manual work."
 >
 
 Small businesses managing 5–10+ contractors lacked an integrated solution. As enterprise tools remained out of reach, teams relied on disconnected systems and manual processes to manage contractors.
@@ -44,7 +44,7 @@ To address this redundancy, I proposed a redesign of the entire dashboard to bec
 
 Following a shift in product priorities, the team revisited the main dashboard to address emerging usability concerns. A quick round of user research uncovered friction in how the data was presented:
 
-- Users found the existing bar chart confusing and difficult to interpret at a glance
+- Users found the bar chart lacked critical business health information, such as expenses
 - The invoice breakdown did not align with user needs—business owners prioritized actionable financial insights like income, expenses, and banking visibility over detailed invoice categorization
 
 These findings confirmed that the dashboard wasn't serving business owners' core needs. They wanted financial oversight at a glance, not redundant invoice displays.
@@ -53,18 +53,17 @@ These findings confirmed that the dashboard wasn't serving business owners' core
 
 While ideating designs, I kept the research findings front and centered. The redesigned dashboard would:
 
-- Replace confusing financial visualizations with clear, scannable metrics (bank balance, monthly growth, etc.)
+- Combine income and expenses into a single visualization for easier comparison of business health
 - Eliminate the irrelevant invoice breakdown in favor of actionable business data
 - Integrate contractor spending visibility to serve the new feature
 - Provide quick access banking functions to reduce navigation clicks
 
-<BeforeAfterSlider
-  beforeImage="/images/case-studies/orchidb/dashboard_before.png"
-  afterImage="/images/case-studies/orchidb/dashboard_after.png"
-  beforeAlt="Original Orchid B dashboard with confusing invoice breakdown"
-  afterAlt="Redesigned Orchid B dashboard with clear financial metrics"
-  beforeLabel="Before"
-  afterLabel="After"
+<FeatureThumbnail
+  src="/images/case-studies/orchidb/dashboard-before-after-light.png"
+  srcDark="/images/case-studies/orchidb/dashboard-before-after-dark.png"
+  alt="Before and after comparison of the Orchid B dashboard. Before, two issues are called out. Incomplete financial overview: the Revenue History bar chart showed revenue alone, without the expense data needed to assess the business's financial health. Redundant dashboard content: the Recent Invoices table, Create an Invoice form and Revenue by Invoice Status chart duplicated the Invoices tab instead of surfacing key insights from across the platform. After, four changes are called out. Scannable key metrics: Total Income, Monthly Growth and Contractor Spending cards prioritize essential financial information. Clearer financial comparison: a Balance Activity chart plots income and expenses together. Quick access to funds: an account balance card is paired with a Quick Transfer action. Contractor spending at a glance: a Recent Contractor Spending table surfaces contractor expenses on the dashboard."
+  contain
+  zoomable
 />
 
 
@@ -77,9 +76,9 @@ The solution centered on a unified contractor dashboard that gave small business
 By enabling quick review with easy access to deeper details, the dashboard removed the need to juggle multiple tools. Contractor data was centralized and intentionally structured to support efficient, informed decision-making.
 
 <FeatureThumbnail
-  src="/images/case-studies/orchidb/feature-dashboard-light.png"
-  srcDark="/images/case-studies/orchidb/feature-dashboard-dark.png"
-  alt="Contractor dashboard overview showing unified view of contractor activity"
+  src="/images/case-studies/orchidb/feature-dashboard-overview.png"
+  alt="Orchid B Contractors dashboard showing total contractor spending, pending invoices, active projects and active contractors, an Average Contractor Spending chart broken down by category, recent contractors and pending invoices."
+  card
   zoomable
 />
 
@@ -88,9 +87,11 @@ By enabling quick review with easy access to deeper details, the dashboard remov
 Real-time visibility into contractor costs across monthly, quarterly, and annual timelines. This gave business owners the transparency they previously lacked.
 
 <FeatureThumbnail
-  src="/images/case-studies/orchidb/feature-spending-light.png"
-  srcDark="/images/case-studies/orchidb/feature-spending-dark.png"
-  alt="Spending insights visualization with timeline breakdowns"
+  src="/images/case-studies/orchidb/feature-dashboard-overview.png"
+  alt="Orchid B Contractors dashboard with the Average Contractor Spending chart highlighted. The chart plots total monthly contractor spending alongside Development, Design, Consulting and Support categories, with Monthly, Quarterly and Yearly views."
+  card
+  ratio={2281 / 1426}
+  highlight={{ left: 15.5, top: 37.8, width: 52.8, height: 60.7 }}
   zoomable
 />
 
@@ -99,9 +100,11 @@ Real-time visibility into contractor costs across monthly, quarterly, and annual
 By centralizing contractor data into a single profile, business owners could manage contractor details, skills, and project history without spreadsheets. Real-time availability and in-app messaging reduced friction in contractor coordination.
 
 <FeatureThumbnail
-  src="/images/case-studies/orchidb/feature-profile-light.png"
-  srcDark="/images/case-studies/orchidb/feature-profile-dark.png"
-  alt="Contractor profile page showing centralized contractor information"
+  src="/images/case-studies/orchidb/feature-contractor-profile.png"
+  alt="Orchid B contractor profile for Acme Tech Solutions showing profile and contact details, availability, completion, on-time delivery and budget adherence rates, project history and an activity log."
+  card
+  ratio={4562 / 2852}
+  imageRadius={1.1}
   zoomable
 />
 

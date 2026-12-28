@@ -8,8 +8,8 @@ interface ReadingProgressProps {
 
 const themeColors: Record<string, { light: string; dark: string }> = {
   "orchid-b": {
-    light: "hsl(293 16% 43%)", // #7A5C7D - dusty purple
-    dark: "hsl(293 12% 77%)",  // #C6B8CC - dusty purple dark
+    light: "hsl(266 42% 46%)", // #6F44A7 - blue-violet
+    dark: "hsl(263 64% 78%)",  // #BFA3EB - blue-violet dark
   },
   "sustainable-trades": {
     light: "hsl(87 15% 43%)",  // #6F7D5C - sage green
