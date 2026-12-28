@@ -23,12 +23,12 @@
     --accent: 224 66% 38%;             /* #2142A1 - deeper blue for links and small text */
     --accent-foreground: 0 0% 100%;
 
-    /* Case study accent - dusty purple for OrchidB (default) */
-    --case-accent: 293 16% 43%;        /* #7A5C7D - dusty purple light mode */
-    --case-accent-foreground: 30 25% 98%;
+    /* Case study accent - blue-violet for OrchidB (default) */
+    --case-accent: 266 42% 46%;        /* #6F44A7 - blue-violet light mode */
+    --case-accent-foreground: 0 0% 100%;
 
-    /* Slider border - light lavender for OrchidB (default) */
-    --slider-border: 248 52% 87%;      /* #D2CDEF - light lavender at 50% opacity */
+    /* Slider border - violet tint for OrchidB (default) */
+    --slider-border: 258 60% 91%;      /* #E3DAF6 - soft violet tint */
 
     /* Sustainable Trades theme - sage green */
     --case-accent-sustainable: 87 15% 43%;    /* #6F7D5C - sage green light mode */
@@ -65,12 +65,12 @@
     --accent: 222 82% 82%;             /* #A9C0F5 */
     --accent-foreground: 219 44% 8%;
 
-    /* Case study accent - dusty purple for OrchidB dark mode (default) */
-    --case-accent: 293 12% 77%;         /* #C6B8CC - dusty purple dark mode */
-    --case-accent-foreground: 20 15% 8%;
+    /* Case study accent - blue-violet for OrchidB dark mode (default) */
+    --case-accent: 263 64% 78%;         /* #BFA3EB - blue-violet dark mode */
+    --case-accent-foreground: 219 44% 8%;
 
-    /* Slider border - dusty purple for OrchidB dark mode (default) */
-    --slider-border: 293 16% 43%;       /* #7A5C7D - dusty purple at 50% opacity */
+    /* Slider border - violet tint for OrchidB dark mode (default) */
+    --slider-border: 262 30% 34%;       /* #503D71 - deep violet tint */
 
     /* Sustainable Trades theme - sage green dark mode */
     --case-accent-sustainable: 111 11% 59%;   /* #8FA18A - sage green dark mode */

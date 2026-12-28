@@ -25,7 +25,7 @@ export function ProblemIllustration() {
   const borderColor = isDark ? "#3d3d5c" : "#e2e0f0";
   const textPrimary = isDark ? "#e8e8f0" : "#2d2d3a";
   const textMuted = isDark ? "#8888a0" : "#6b6b80";
-  const accentPurple = isDark ? "#C6B8CC" : "#7A5C7D";
+  const accentPurple = isDark ? "#BFA3EB" : "#6F44A7";
   const warningColor = isDark ? "#f59e0b" : "#d97706";
   const arrowColor = isDark ? "#6b6b80" : "#9999a8";
 

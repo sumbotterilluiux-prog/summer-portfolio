@@ -14,17 +14,17 @@ export function ProblemSection({ children, src, srcDark, alt = "Problem illustra
     <div className="not-prose">
       {/* Problem text content */}
       <div className="prose prose-lg dark:prose-invert max-w-none">{children}</div>
-      {/* Illustration below the text */}
-      <div className="mt-6 mx-auto max-w-2xl">
-        <div className="w-full overflow-hidden rounded-[25px] border border-border bg-secondary/50 flex items-center justify-center">
+      {/* Illustration below the text: same width and frame as every other case study visual */}
+      <div className="my-6">
+        <div className="w-full overflow-hidden rounded-lg border border-border bg-secondary flex items-center justify-center">
           {hasImage ? (
             <>
               {/* Light mode image */}
               <Image
                 src={src || srcDark!}
                 alt={alt}
-                width={800}
-                height={400}
+                width={1344}
+                height={820}
                 className={`w-full h-auto ${srcDark ? "dark:hidden" : ""}`}
               />
               {/* Dark mode image */}
@@ -32,8 +32,8 @@ export function ProblemSection({ children, src, srcDark, alt = "Problem illustra
                 <Image
                   src={srcDark}
                   alt={alt}
-                  width={800}
-                  height={400}
+                  width={1344}
+                  height={820}
                   className="w-full h-auto hidden dark:block"
                 />
               )}

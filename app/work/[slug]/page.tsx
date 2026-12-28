@@ -6,7 +6,6 @@ import { getCaseStudies, getCaseStudyBySlug } from "@/lib/mdx";
 import { Callout } from "@/components/ui/Callout";
 import { Quote } from "@/components/ui/Quote";
 import { ImageFrame } from "@/components/ui/ImageFrame";
-import { BeforeAfterSlider } from "@/components/ui/BeforeAfterSlider";
 import { OutcomeCard, OutcomeCardGrid } from "@/components/ui/OutcomeCard";
 import { SectionDivider } from "@/components/ui/SectionDivider";
 import { HeroImage } from "@/components/ui/HeroImage";
@@ -25,7 +24,6 @@ const components = {
   Callout,
   Quote,
   ImageFrame,
-  BeforeAfterSlider,
   OutcomeCard,
   OutcomeCardGrid,
   SectionDivider,
@@ -157,8 +155,8 @@ export default async function CaseStudyPage({
             )}
           </header>
 
-          {/* Content: running text keeps a readable measure, visuals use the full width */}
-          <div className="prose prose-lg dark:prose-invert max-w-none prose-headings:scroll-mt-24 prose-h2:mb-4 prose-h2:mt-20 prose-h2:text-3xl prose-h3:mt-8 prose-h3:text-xl prose-li:marker:text-muted-foreground [&>:is(p,ul,ol,h2,h3,h4,blockquote)]:max-w-3xl [&>h2+p]:mt-0 [&>h2+div]:mt-0 [&>h2+h3]:mt-3">
+          {/* Content: text and visuals share the full content width */}
+          <div className="prose prose-lg dark:prose-invert max-w-none prose-headings:scroll-mt-24 prose-h2:mb-4 prose-h2:mt-20 prose-h2:text-3xl prose-h3:mt-8 prose-h3:text-xl prose-li:marker:text-muted-foreground [&>h2+p]:mt-0 [&>h2+div]:mt-0 [&>h2+h3]:mt-3">
             <MDXRemote source={caseStudy.content} components={components} />
           </div>
 

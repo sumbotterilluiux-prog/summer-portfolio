@@ -5,8 +5,8 @@ import { usePathname } from "next/navigation";
 
 const themeColors: Record<string, { light: string; dark: string }> = {
   "orchid-b": {
-    light: "hsl(293 16% 43%)", // dusty purple
-    dark: "hsl(293 12% 77%)",
+    light: "hsl(266 42% 46%)", // #6F44A7 - blue-violet
+    dark: "hsl(263 64% 78%)",   // #BFA3EB - blue-violet dark
   },
   "sustainable-trades": {
     light: "hsl(87 15% 43%)",  // sage green
