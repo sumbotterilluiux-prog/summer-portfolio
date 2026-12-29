@@ -1,9 +1,11 @@
 export function Callout({
   children,
   type = "info",
+  fullWidth = false,
 }: {
   children: React.ReactNode;
   type?: "info" | "warning" | "success";
+  fullWidth?: boolean;
 }) {
   const styles = {
     info: "border-primary/20 bg-primary/[0.06]",
@@ -15,7 +17,7 @@ export function Callout({
 
   return (
     <div
-      className={`my-8 max-w-3xl rounded-2xl border px-5 py-4 ${styles[type]}`}
+      className={`my-8 ${fullWidth ? "" : "max-w-3xl "}rounded-2xl border px-5 py-4 ${styles[type]}`}
       role="note"
       aria-label={`${type} callout`}
     >

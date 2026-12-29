@@ -106,10 +106,10 @@ export default async function CaseStudyPage({
             <p className="mt-12 font-mono text-xs uppercase tracking-wider text-muted-foreground">
               {caseStudy.domain}
             </p>
-            <h1 className="mt-4 max-w-4xl text-balance text-4xl font-medium leading-[1.05] tracking-[-0.035em] sm:text-5xl lg:text-6xl">
+            <h1 className="mt-4 text-balance text-4xl font-medium leading-[1.05] tracking-[-0.035em] sm:text-5xl lg:text-6xl">
               {caseStudy.title}
             </h1>
-            <p className="mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground lg:text-xl">
+            <p className="mt-6 text-lg leading-relaxed text-muted-foreground lg:text-xl">
               {caseStudy.excerpt}
             </p>
 
@@ -141,7 +141,7 @@ export default async function CaseStudyPage({
 
             {caseStudy.confidential && (
               <div className="mt-10">
-                <Callout type="info">
+                <Callout type="info" fullWidth>
                   <strong>Confidentiality Note:</strong> This case study contains
                   sanitized information to respect confidentiality agreements.
                   Specific metrics, screenshots, and proprietary details have been
