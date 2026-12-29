@@ -34,6 +34,10 @@
     --case-accent-sustainable: 150 30% 34%;    /* #3D7157 - sage green light mode */
     --case-secondary-sustainable: 148 34% 88%; /* #D6EBE0 - soft sage tint */
 
+    /* Najaa theme - marigold */
+    --case-accent-najaa: 36 92% 30%;          /* #935B06 - deep marigold, text-safe light mode */
+    --case-secondary-najaa: 36 92% 66%;       /* #F8B859 - marigold (mockups, progress bar) */
+
     /* M360 User Research theme - blue */
     --case-accent-m360: 209 54% 42%;          /* #326EA5 - blue primary light mode */
     --case-secondary-m360: 213 56% 64%;       /* #6F9ED6 - blue secondary light mode */
@@ -75,6 +79,9 @@
     /* Sustainable Trades theme - sage green dark mode */
     --case-accent-sustainable: 148 28% 66%;   /* #90C1A7 - sage green dark mode */
     --case-secondary-sustainable: 150 22% 24%; /* #304B3D - deep sage tint */
+
+    --case-accent-najaa: 36 92% 66%;          /* #F8B859 - marigold dark mode */
+    --case-secondary-najaa: 36 92% 66%;       /* #F8B859 - marigold (mockups, progress bar) */
 
     /* M360 User Research theme - blue dark mode */
     --case-accent-m360: 210 63% 63%;          /* #64A0DC - blue primary dark mode */

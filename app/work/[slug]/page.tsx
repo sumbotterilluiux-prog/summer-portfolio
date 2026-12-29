@@ -19,6 +19,7 @@ import { PrototypeDemo } from "@/components/ui/PrototypeDemo";
 import { OutcomeWithFeedback } from "@/components/ui/OutcomeWithFeedback";
 import { MobileGifShowcase } from "@/components/ui/MobileGifShowcase";
 import { ImageGrid } from "@/components/ui/ImageGrid";
+import { BeforeAfter } from "@/components/ui/BeforeAfter";
 
 const components = {
   Callout,
@@ -36,6 +37,7 @@ const components = {
   OutcomeWithFeedback,
   MobileGifShowcase,
   ImageGrid,
+  BeforeAfter,
 };
 
 export async function generateStaticParams() {
