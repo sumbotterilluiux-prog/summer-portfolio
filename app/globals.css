@@ -31,8 +31,8 @@
     --slider-border: 258 60% 91%;      /* #E3DAF6 - soft violet tint */
 
     /* Sustainable Trades theme - sage green */
-    --case-accent-sustainable: 87 15% 43%;    /* #6F7D5C - sage green light mode */
-    --case-secondary-sustainable: 100 11% 67%; /* #A8B5A2 - light sage secondary */
+    --case-accent-sustainable: 150 30% 34%;    /* #3D7157 - sage green light mode */
+    --case-secondary-sustainable: 148 34% 88%; /* #D6EBE0 - soft sage tint */
 
     /* M360 User Research theme - blue */
     --case-accent-m360: 209 54% 42%;          /* #326EA5 - blue primary light mode */
@@ -73,8 +73,8 @@
     --slider-border: 262 30% 34%;       /* #503D71 - deep violet tint */
 
     /* Sustainable Trades theme - sage green dark mode */
-    --case-accent-sustainable: 111 11% 59%;   /* #8FA18A - sage green dark mode */
-    --case-secondary-sustainable: 105 10% 39%; /* #5C6B57 - dark sage secondary */
+    --case-accent-sustainable: 148 28% 66%;   /* #90C1A7 - sage green dark mode */
+    --case-secondary-sustainable: 150 22% 24%; /* #304B3D - deep sage tint */
 
     /* M360 User Research theme - blue dark mode */
     --case-accent-m360: 210 63% 63%;          /* #64A0DC - blue primary dark mode */

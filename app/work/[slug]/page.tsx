@@ -14,11 +14,11 @@ import { ReadingProgress } from "@/components/ui/ReadingProgress";
 import { CaseStudyHero } from "@/components/ui/CaseStudyHero";
 import { ProblemIllustration } from "@/components/ui/ProblemIllustration";
 import { ProblemSection } from "@/components/ui/ProblemSection";
-import { ProductFlowDiagram } from "@/components/ui/ProductFlowDiagram";
 import { ScrollableImage } from "@/components/ui/ScrollableImage";
 import { PrototypeDemo } from "@/components/ui/PrototypeDemo";
 import { OutcomeWithFeedback } from "@/components/ui/OutcomeWithFeedback";
 import { MobileGifShowcase } from "@/components/ui/MobileGifShowcase";
+import { ImageGrid } from "@/components/ui/ImageGrid";
 
 const components = {
   Callout,
@@ -31,11 +31,11 @@ const components = {
   FeatureThumbnail,
   ProblemIllustration,
   ProblemSection,
-  ProductFlowDiagram,
   ScrollableImage,
   PrototypeDemo,
   OutcomeWithFeedback,
   MobileGifShowcase,
+  ImageGrid,
 };
 
 export async function generateStaticParams() {

@@ -12,8 +12,8 @@ const themeColors: Record<string, { light: string; dark: string }> = {
     dark: "hsl(263 64% 78%)",  // #BFA3EB - blue-violet dark
   },
   "sustainable-trades": {
-    light: "hsl(87 15% 43%)",  // #6F7D5C - sage green
-    dark: "hsl(111 11% 59%)", // #8FA18A - sage green dark
+    light: "hsl(150 30% 34%)", // #3D7157 - sage green
+    dark: "hsl(148 28% 66%)",  // #90C1A7 - sage green dark
   },
   "najaa": {
     light: "hsl(45 80% 45%)",  // golden yellow

@@ -9,8 +9,8 @@ const heroImages: Record<string, { light: string; dark: string }> = {
     dark: "/images/case-studies/orchidb/orchidb-hero.png",
   },
   "sustainable-trades": {
-    light: "/images/case-studies/sustainable_trades/sustainable_hero_light.png",
-    dark: "/images/case-studies/sustainable_trades/sustainable_hero_dark.png",
+    light: "/images/case-studies/sustainable_trades/sustainable-hero-sage.png",
+    dark: "/images/case-studies/sustainable_trades/sustainable-hero-sage.png",
   },
   "najaa": {
     light: "/images/case-studies/najaa/hero_image_light.png",
