@@ -12,9 +12,14 @@ interface ImageLightboxProps {
   onNext?: () => void;
   /** Optional label shown above the image, e.g. "2 / 4 · Basic dashboard". */
   label?: string;
+  /**
+   * For tall images such as full-length phone screens: show the image at a
+   * readable width and let it scroll, instead of shrinking it to the screen height.
+   */
+  scrollable?: boolean;
 }
 
-export function ImageLightbox({ src, alt, isOpen, onClose, onPrev, onNext, label }: ImageLightboxProps) {
+export function ImageLightbox({ src, alt, isOpen, onClose, onPrev, onNext, label, scrollable = false }: ImageLightboxProps) {
   const isGallery = Boolean(onPrev || onNext);
 
   const handleKeyDown = useCallback(
@@ -115,17 +120,33 @@ export function ImageLightbox({ src, alt, isOpen, onClose, onPrev, onNext, label
       )}
 
       {/* Image container */}
-      <div
-        className="relative z-10 flex items-center justify-center"
-        onClick={(e) => e.stopPropagation()}
-      >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={src}
-          alt={alt}
-          className={`max-h-[90vh] rounded-lg object-contain shadow-2xl ${isGallery ? "max-w-[calc(100vw-7rem)] md:max-w-[calc(100vw-9rem)]" : "max-w-[90vw]"}`}
-        />
-      </div>
+      {scrollable ? (
+        // key resets the scroll position to the top when browsing to another image
+        <div
+          key={src}
+          className="relative z-10 max-h-[84vh] overflow-y-auto rounded-lg shadow-2xl"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={src}
+            alt={alt}
+            className="block h-auto w-[min(420px,calc(100vw-7rem))]"
+          />
+        </div>
+      ) : (
+        <div
+          className="relative z-10 flex items-center justify-center"
+          onClick={(e) => e.stopPropagation()}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={src}
+            alt={alt}
+            className={`max-h-[90vh] rounded-lg object-contain shadow-2xl ${isGallery ? "max-w-[calc(100vw-7rem)] md:max-w-[calc(100vw-9rem)]" : "max-w-[90vw]"}`}
+          />
+        </div>
+      )}
 
       {/* Hint text */}
       <p className="absolute bottom-4 left-1/2 z-10 -translate-x-1/2 text-sm text-muted-foreground">
@@ -135,6 +156,7 @@ export function ImageLightbox({ src, alt, isOpen, onClose, onPrev, onNext, label
             <kbd className="rounded bg-secondary px-1.5 py-0.5 text-xs font-medium">→</kbd> to browse ·{" "}
           </>
         )}
+        {scrollable && <>Scroll to see the full screen · </>}
         Press <kbd className="rounded bg-secondary px-1.5 py-0.5 text-xs font-medium">Esc</kbd> or click anywhere to close
       </p>
     </div>

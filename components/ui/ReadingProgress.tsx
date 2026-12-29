@@ -16,8 +16,8 @@ const themeColors: Record<string, { light: string; dark: string }> = {
     dark: "hsl(148 28% 66%)",  // #90C1A7 - sage green dark
   },
   "najaa": {
-    light: "hsl(45 80% 45%)",  // golden yellow
-    dark: "hsl(45 70% 55%)",   // golden yellow dark
+    light: "hsl(36 92% 66%)", // #F8B859 - marigold
+    dark: "hsl(36 92% 66%)",  // #F8B859 - marigold
   },
   "fop-user-research": {
     light: "hsl(209 54% 42%)",  // #326EA5 - blue

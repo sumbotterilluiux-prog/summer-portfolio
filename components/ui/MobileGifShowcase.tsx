@@ -6,7 +6,7 @@ interface MobileGifItem {
   src: string;
   srcDark?: string;
   title: string;
-  description: string;
+  description?: string;
 }
 
 interface MobileGifShowcaseProps {
@@ -47,14 +47,16 @@ export function MobileGifShowcase({ items }: MobileGifShowcaseProps) {
               />
             </div>
 
-            {/* Title and Description */}
+            {/* Title and optional description */}
             <div className="mt-4 text-center">
               <h4 className="text-base font-medium text-foreground">
                 {item.title}
               </h4>
-              <p className="mt-1 text-sm text-muted-foreground">
-                {item.description}
-              </p>
+              {item.description && (
+                <p className="mt-1 text-sm text-muted-foreground">
+                  {item.description}
+                </p>
+              )}
             </div>
           </div>
         );

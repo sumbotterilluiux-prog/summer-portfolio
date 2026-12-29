@@ -15,6 +15,7 @@ export function FeatureThumbnail({
   ratio = 16 / 10,
   highlight,
   imageRadius,
+  hug = false,
 }: {
   src: string;
   srcDark?: string;
@@ -40,6 +41,11 @@ export function FeatureThumbnail({
    * width (for frames exported with square corners). The file is untouched.
    */
   imageRadius?: number;
+  /**
+   * Card only: size the card to the image's own shape (from `ratio`) instead of
+   * the fixed 16:10 box, so wide images don't leave empty bands above and below.
+   */
+  hug?: boolean;
 }) {
   const [isDark, setIsDark] = useState(false);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
@@ -75,7 +81,7 @@ export function FeatureThumbnail({
         <div
           className={`w-full ${
             card
-              ? "aspect-[16/10] rounded-2xl border border-border bg-secondary p-4 sm:p-8 lg:p-10"
+              ? `${hug ? "" : "aspect-[16/10] "}rounded-2xl border border-border bg-secondary ${hug ? "p-3 sm:p-5 lg:p-6" : "p-4 sm:p-8 lg:p-10"}`
               : `overflow-hidden rounded-lg border border-border bg-secondary ${contain ? "" : "aspect-[16/10]"}`
           } ${zoomable ? "cursor-zoom-in transition-transform hover:scale-[1.01]" : ""}`}
           onClick={handleClick}
@@ -87,13 +93,13 @@ export function FeatureThumbnail({
           {card ? (
             // The image box takes the image's own shape (centred in the padded card),
             // so highlight percentages line up with the picture at every size.
-            <div className="relative mx-auto h-full max-w-full" style={{ aspectRatio: ratio }}>
+            <div className={`relative mx-auto max-w-full ${hug ? "w-full" : "h-full"}`} style={{ aspectRatio: ratio }}>
               <Image
                 src={imageSrc}
                 alt={alt}
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1072px"
-                className="object-contain drop-shadow-[0_8px_24px_rgba(14,26,43,0.12)]"
+                className={`object-contain ${hug ? "" : "drop-shadow-[0_8px_24px_rgba(14,26,43,0.12)]"}`}
                 // Horizontal radius is % of width, vertical % of height: scale the
                 // vertical value by the ratio so the corners stay circular.
                 style={imageRadius ? { borderRadius: `${imageRadius}% / ${imageRadius * ratio}%` } : undefined}

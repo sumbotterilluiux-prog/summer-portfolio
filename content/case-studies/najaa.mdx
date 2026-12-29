@@ -11,14 +11,14 @@ excerpt: "Designed reflective tracking and statistics features to help Najaa use
 confidential: false
 featured: true
 date: "2023-12-15"
-thumbnail: "/images/case-studies/najaa/najaa_thumbnail_light.png"
-thumbnailDark: "/images/case-studies/najaa/najaa_thumbnail_dark.png"
+thumbnail: "/images/case-studies/najaa/najaa-thumbnail.png"
+thumbnailDark: "/images/case-studies/najaa/najaa-thumbnail.png"
 ---
 
 ## Background
 
 Najaa is a health and wellness application designed to support individuals throughout
-their recovery journey by providing structure, accountability, and access to supportive resoruces.  
+their recovery journey by providing structure, accountability, and access to supportive resources.
 
 ### The Problem
 
@@ -29,88 +29,176 @@ tools. This resulted in high drop-off rates and frustration among new users.
 ### Product Direction
 
 To address retention and engagement challenges, the product roadmap focused on expanding Najaa into a 
-more comprehensive recorvery platform. This included:
+more comprehensive recovery platform. This included:
 - **Learning experiences** to support mental and emotional wellness through guided content
-- **A blocking feature** to help users avoid triggering or harmful content.
-- **An expanded tracking and statistics experience** that allowed users to record.
-vistories and setbacks, uncover behavior patterns, and reflect on progress over time.
+- **A blocking feature** to help users avoid triggering or harmful content
+- **An expanded tracking and statistics experience** that allowed users to record
+victories and setbacks, uncover behavior patterns, and reflect on progress over time
 
 ### My Contribution
 
 My main responsibility was to transform a basic task-based tracker into a more reflective, insight-driven 
-expeirence that helped users understand their recovery patterns over time. I also contributed 
-to the homepage UI rework, refining layout and hierarchy to ensure high-value features were more quickly accessible
-to users. 
+experience that helped users understand their recovery patterns over time. I also contributed 
+to the homepage UI rework, refining layout and hierarchy to ensure high-value features were quicker to reach.
+
+## Design Approach
+
+I started by researching how health and wellness apps such as Brainbuddy and Headspace approach
+tracking and progress, along with many others in the space. Two findings shaped the work:
+reflection-driven tracking, which logs context and emotions, creates more meaningful self-awareness
+and long-term value, and users working on themselves respond better to support and guidance than to
+blame or alarm.
+
+From there, I mapped two user flows for the tracking feature: viewing statistics on
+progress, and recording a daily victory or setback. Both start from the homepage, where users can reach tracking
+through the Progress card or the Track tab.
+
+<FeatureThumbnail
+  src="/images/case-studies/najaa/userflow-light.png"
+  srcDark="/images/case-studies/najaa/userflow-dark.png"
+  alt="User flows. View statistics: from the homepage, users tap the Progress card or the Track tab to reach the Tracking page, then tap Statistics to open the Statistics page. Record daily progress: from the Tracking page, users tap the Setback or Victory button, record their setback or victory, and save. Saving opens the updated Tracking page; not saving returns them to the Tracking page."
+  contain
+  zoomable
+  caption="User flows for viewing statistics and recording daily progress"
+/>
+
+I then developed med-fi wireframes for both flows. The setback check-in asks different questions from
+the victory check-in, focusing on triggers, surroundings, and feelings, so users can reflect on what
+led to a difficult day.
+
+<ImageGrid
+  columns={4}
+  fit="top"
+  ratio={390 / 844}
+  items={[
+    { src: "/images/case-studies/najaa/medfi/home.png", alt: "Med-fi homepage with a Progress card showing three progress rings, a Daily Check-In card asking whether today was a victory or a setback, and a learning modules section", caption: "Home" },
+    { src: "/images/case-studies/najaa/medfi/track.png", alt: "Med-fi Track dashboard with a monthly calendar of victories and setbacks, current target and streak progress, a Daily Check-In card, awards, tasks, and goals", caption: "Track" },
+    { src: "/images/case-studies/najaa/medfi/stats-setback.png", alt: "Med-fi Statistics page when setbacks are higher: a 44% victories and 56% setbacks ring chart, an insight that reassures the user and offers a Learn More button, and a breakdown of setback triggers", caption: "Statistics · more setbacks" },
+    { src: "/images/case-studies/najaa/medfi/stats-victory.png", alt: "Med-fi Statistics page when victories are higher: a 64% victories and 36% setbacks ring chart, an insight congratulating the user with a Share Stats button, and a breakdown of the actions behind victories", caption: "Statistics · more victories" },
+    { src: "/images/case-studies/najaa/medfi/record-victory.png", alt: "Med-fi Record Victory modal over the dimmed Track dashboard, inviting the user to describe the thoughts, feelings, and experiences behind the victory, with Cancel and Continue buttons", caption: "Record victory" },
+    { src: "/images/case-studies/najaa/medfi/victory-question.png", alt: "Med-fi Daily Check-In question asking what strategies helped achieve the victory, with options such as distraction techniques, meditation practices, and reaching out to a support system", caption: "Victory check-in" },
+    { src: "/images/case-studies/najaa/medfi/setback-question.png", alt: "Med-fi Daily Check-In question asking what triggered the setback, with options such as strong emotional distress, boredom or idleness, and feelings of loneliness or isolation", caption: "Setback check-in" },
+    { src: "/images/case-studies/najaa/medfi/submitted-confirmation.png", alt: "Med-fi Submitted confirmation explaining that the daily check-in was recorded and will be used to calculate trends, with a Back to Homepage button", caption: "Submitted" },
+  ]}
+/>
 
 ## Designing Reflective Tracking for Recovery
 
 Basic tracking only allowed users to mark victories or setbacks, without capturing *why,* *how,* or *what they were feeling*.
 This limited users' ability to understand patterns tied to emotions, triggers, or environment. 
 
-Research across mental health and wellness apps showed that reflection-driven tracking, logging 
-context and emotions, creates more meaningful self awareness and long-term value.
+The Daily Check-In now walks users through what helped or triggered their day, where they were,
+and how they felt, with an optional note for anything else.
 
 <FeatureThumbnail
-  src="/images/case-studies/najaa/featured_design_light_1.png"
-  srcDark="/images/case-studies/najaa/featured_design_dark_1.png"
-  alt="Najaa tracking high fidelity designs"
-  contain
+  src="/images/case-studies/najaa/feature-daily-checkin.png"
+  alt="Five Daily Check-In screens in sequence: strategies that helped achieve a victory, positive actions that supported it, environments that contributed, emotions that accompanied a setback, and an optional note for further details"
+  card
+  ratio={4812 / 1852}
+  hug
   zoomable
 />
 
 ## Designing Statistics with Emotional Safety
 
-Help users recognize patterns over time *without* reinforcing guilt, pressure, or failure.
+Recovery doesn't stop after a few weeks, months, or years. The statistics needed to help users
+recognize patterns over time *without* reinforcing guilt, pressure, or failure.
+
+- **Support instead of alarm:** When setbacks outnumber victories, the insight reassures users
+  that it's okay instead of warning them. A setback doesn't mean their recovery is over, so a
+  Learn More button takes them to the Learn tab for ways to get back on track.
+- **Celebrate and share victories:** When victories lead, the insight congratulates users on
+  their progress, and Share Stats lets them keep family, friends, and support groups informed.
+- **See the whole journey:** Weekly, monthly, and yearly views let users look back to when they
+  started, see how long their victories have lasted, and notice when setbacks recur, such as
+  around holidays or certain seasons.
+- **Connect patterns to check-ins:** Breakdowns built from daily check-in answers show what tends
+  to trigger setbacks and which habits keep victories going.
 
 <FeatureThumbnail
-  src="/images/case-studies/najaa/featured_design_light_2.png"
-  srcDark="/images/case-studies/najaa/featured_design_dark_2.png"
-  alt="Najaa statistics high fidelity designs"
-  contain
+  src="/images/case-studies/najaa/feature-statistics-emotional-safety.png"
+  alt="Five Statistics screens showing a victories and setbacks ring chart, an insight card that congratulates a streak with a share option, a breakdown of the actions behind victories, and a supportive insight with a Learn More button when setbacks increase"
+  card
+  ratio={4812 / 1852}
+  hug
   zoomable
 />
-## Final Designs
+
+## Before & After
+
+The redesign reshaped the two screens at the center of my work: the Tracking page and the homepage.
+
+### 1. Turning Tracking Into Reflection
+
+- **What wasn't working:** Tracking let users mark a day as a victory or setback on a calendar, with
+  no way to capture why it happened or how they felt, and no view of their progress over time.
+- **What changed:** The Track page now opens with the Daily Check-In, the calendar highlights
+  streaks, and a new Statistics view shows the balance of victories and setbacks alongside
+  supportive insights.
+
+<BeforeAfter
+  before={[
+    { src: "/images/case-studies/najaa/before-after/before-tracking.png", width: 780, height: 2086, alt: "Original Tracking page with a September calendar, a card asking whether today was a victory or a setback with Setback and Victory buttons, and a Goals checklist", caption: "Original Tracking page" },
+  ]}
+  after={[
+    { src: "/images/case-studies/najaa/before-after/after-track-full.png", width: 780, height: 3064, alt: "Redesigned Track screen with the Daily Check-In card at the top, a December calendar where victories, setbacks, and streaks are highlighted, current target and streak length with a View Stats button, an Awards carousel, a Goals checklist, and a collapsed Tasks section", caption: "Track" },
+    { src: "/images/case-studies/najaa/before-after/after-statistics-full.png", width: 780, height: 2924, alt: "New Statistics screen showing 64% victories and 36% setbacks in a ring chart with weekly, monthly, and yearly views, an insight congratulating the user on their streak with a Share Stats button, and a breakdown of the actions behind victories", caption: "Statistics" },
+  ]}
+/>
+
+### 2. Giving the Homepage Clear Priorities
+
+- **What wasn't working:** Awards, progress, tasks, goals, and support links were stacked with
+  equal weight, and the daily check-in sat inside the Progress card, so high-value features
+  weren't quick to reach.
+- **What changed:** The Daily Check-In moved to the top as its own card, awards, goals, and tasks
+  moved to the Track page alongside the user's progress, and learning modules surface where users left off.
+
+<BeforeAfter
+  before={[
+    { src: "/images/case-studies/najaa/before-after/before-home.png", width: 780, height: 2594, alt: "Original homepage with an Awards row, a Progress card containing the victory or setback question and three progress rings, collapsed Tasks and Goals sections, and Contact Mentor and Contact Coach buttons", caption: "Original homepage" },
+  ]}
+  after={[
+    { src: "/images/case-studies/najaa/before-after/after-home-full.png", width: 780, height: 2812, alt: "Redesigned homepage with the Daily Check-In card at the top, a Progress card with three rings and a View More button, a learning modules section showing section 5 of 10, an Everyday Headspace meditation card, and a Feeling Stuck card with Contact Mentor and Contact Coach buttons", caption: "Homepage" },
+  ]}
+/>
+
+## The Experience in Motion
 
 <MobileGifShowcase
   items={[
     {
       src: "/images/case-studies/najaa/najaa_homescreen_light.gif",
       srcDark: "/images/case-studies/najaa/najaa_homescreen_dark.gif",
-      title: "HOMESCREEN",
-      description: "Redesigned homepage with improved hierarchy and quick access to key features."
+      title: "HOMESCREEN"
     },
     {
       src: "/images/case-studies/najaa/najaa_tracking_light.gif",
       srcDark: "/images/case-studies/najaa/najaa_tracking_dark.gif",
-      title: "TRACKING",
-      description: "Reflection-driven tracking that captures emotions, triggers, and context."
+      title: "TRACKING"
     },
     {
       src: "/images/case-studies/najaa/najaa_statistics_light.gif",
       srcDark: "/images/case-studies/najaa/najaa_statistics_dark.gif",
-      title: "STATISTICS",
-      description: "Pattern recognition over time with emotionally safe progress visualization."
+      title: "STATISTICS"
     }
   ]}
 />
 
 ## Measuring Outcomes
 
-Impact was measured with qualitative and quantitative methods. Hotjar was utilized for qualitative behavior insights (heatmaps, session recordings) and Google Analytics for quantitative engagement tracking.
+Before launch, I ran feature walkthroughs with around 10 users to gather feedback on the redesigned
+homepage and expanded tracking, and participants responded positively. After launch, Hotjar (heatmaps,
+session recordings) and Google Analytics measured behavior and engagement.
 
-<OutcomeCardGrid>
+<OutcomeCardGrid columns={2}>
   <OutcomeCard
-    metric="15%"
+    metric="+15%"
     title="Increase in User Engagement"
     description="Driven in part by higher interaction with the expanded tracking flow and repeat visits to the statistics experience."
   />
   <OutcomeCard
-    metric="12%"
-    title="Increase in Positive Feedback"
-    description="Surfaced through the updated homepage payout and contextual insights within tracking."
-  />
-  <OutcomeCard
-    metric="10%"
+    metric="+10%"
     title="Boost in User Retention"
     description="Indicating that features designed to help users reflect on progress and patterns contributed to continued return usage."
   />
@@ -128,3 +216,5 @@ than viewing victories and setbacks in isolation.
 
 While engagement and retention metrics showed positive results, I would invest more time in qualitative follow-ups such as 
 interviews or diary studies, to better understand how users interpret their statistics over longer periods of recovery.
+Recruiting users for sessions was difficult at an early-stage startup, so planning recruitment earlier would help
+gather a larger, more consistent group of participants.
