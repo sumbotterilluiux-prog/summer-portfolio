@@ -36,7 +36,7 @@ function ToolMark({
   );
 }
 
-/** "Currently with" (company) and "Vibecoding with" (Claude, Cursor) strip under the hero. */
+/** "Currently with" (company) and "Vibecoding with" (Claude, GrokBot) strip under the hero. */
 export function ToolLogos() {
   const label = "text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground";
 
@@ -71,7 +71,7 @@ export function ToolLogos() {
               <path d={CLAUDE_PATH} />
             </svg>
           </ToolMark>
-          <ToolMark label="Cursor">
+          <ToolMark label="GrokBot">
             {/* The cube tilts like it's being picked up */}
             <svg
               viewBox="0 0 24 24"
