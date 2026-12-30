@@ -1,177 +1,191 @@
 ---
-title: "Reimaging Enterprise Field Tools"
+title: "Redefining the Role of a Field Operations Platform"
 slug: "fop-user-research"
 domain: "B2B Field Operations Platform"
-company: "Global Beverage Distribution"
-role: "Lead Product Designer & Researcher"
+company: "Anheuser-Busch"
+role: "Lead Designer & Researcher"
 timeframe: "9 months"
+year: "2025"
 team: "Product Design & Cross-functional Stakeholders"
-impact: "Redesigning enterprise workflows to turn complexity into clarity for field teams operating at scale."
-excerpt: "Translated fragmented workflows into a unified execution model, aligning product architecture with real user behavior and future scalability."
+impact: "Defined 3 product priorities from research with 100+ field participants"
+excerpt: "A research initiative that uncovered why field teams worked around their platform, and pinpointed which parts of the sales rep's day to rework first."
 confidential: true
+confidentialNote: "Some details have been generalized to protect confidential information."
 featured: true
 date: "2024-11-15"
-thumbnail: "/images/case-studies/m360_research/user_research_thumbnail.png"
+thumbnail: "/images/case-studies/m360_research/m360-research-thumbnail-rose-4x3.png"
 ---
 
-## Challenge
+<SectionHeader label="Background">A platform designed to support field teams throughout their day</SectionHeader>
 
-Field teams struggled with a fragmented platform, slow updates, complex navigation, and unclear task guidance. This was
-reflected in negative NPS scores and consistent user feedback. As a result, adoption remained low and nearly 90% of platform 
-features were underutilized.
+The platform was developed to support field sales representatives in managing their daily responsibilities, from planning account
+visits and reviewing performance to executing objectives and tracking progress.
 
-## My Role
+Operating in a fast-paced environment with limited time at each account, representatives needed quick access to relevant information
+to make informed decisions throughout their day.
 
-As the lead designer on this initiative, I also led the research effort to better understand how the platform supported real field workflows.
-My responsibilites included:
-
-- Defining and leading a multi-level research initiative across field teams and regional leadership
-- Conducting 30+ in-depth user interviews and contextual inquiries to understand behaviors, motivations, and workflow challenges
-- Faciltating a Jobs to be Done workshops (JTBD) with 100+ participants to identify gaps between task importance and satisfaction
-- Synthesizing qualitative insights and quantitative usage data to uncover adoption patterns and workflow inefficiencies
-- Analyzing behavioral analytics to uncover adoption patterns and workflow inefficiencies
-- Running prototype validation sessions with 50+ users to test and refine proposed workflow improvements
-
-### Research Overview
-
-<ImageFrame
-  src="/images/case-studies/m360_research/approach_light.png"
-  srcDark="/images/case-studies/m360_research/approach_dark.png"
-  alt="Research approach overview"
-  width={1600}
-  height={810}
-  maxWidth={660}
-  centered
-  minimal
-  className="!mt-3 !mb-4"
+<DayFlow
+  steps={[
+    { label: "Before a visit", text: "Plan routes and review priorities" },
+    { label: "During a visit", text: "Execute objectives and complete tasks" },
+    { label: "After a visit", text: "Review performance and track progress" },
+  ]}
 />
 
-I began by analyzing NPS feedback and internal user input through affinity mapping, which highlighted consistent issues around 
-**usability**, **navigation complexity**, and **delayed updates**. I then mapped the application architecture to understand how the 
-structure of the platform contributed to daily workflows. 
+<Statement label="The Problem" heading>Declining user sentiment raised questions about the platform's effectiveness</Statement>
 
-To validate these patterns, I conducted in-depth interviews with field reps and team leads to uncover motivations, behaviors, and pain points 
-in their daily routines. Click-path analysis confirmed where users spent time, where they abandoned tasks, and which features were underutilized. 
+Despite the platform's intended role in supporting daily field operations, negative Net Promoter Scores (NPS) and recurring user
+feedback raised concerns about the overall experience.
 
-JTBD workshops were then done across additional field teams and regional managers to quantify critical workflow gaps across all levels. Identifying critical 
-tasks and prioritizing opportunities for redesign. Early prototype testing of proposed solutions allowed us to ensure improvements aligned with real user behavior 
-before moving into design execution. 
+While the feedback highlighted frustrations with the platform, the underlying causes and their impact on daily workflows remained unclear.
 
-## Problem Landscape
+I led a research initiative to understand what was driving user dissatisfaction, identify unmet needs and uncover opportunities to
+better support field teams.
 
-Although the platform offered broad feature coverage, NPS remained negative, with significantly more detractors than promoters. Feedback pointed to navigation complexity, 
-delayed updates, and the need to switch between multiple systems to complete core tasks. For field teams operating in time-constrained environments, these inefficiencies 
-compounded quickly.
+<PullStatement label="Research question">How well does the platform support the realities of working in the field?</PullStatement>
 
-Behavioral data reinforced the issue. While the platform contained a wide range of features, **85-90% of them saw little to no engagement**. Activity was concentrated 
-around compliance-driven workflows: account lists, objectives, visits, and surveys. Even then, interactions were often superficial. Reps would tap into features to register
-activity, then immediately transition to a separate operating system that offered more reliable features.
+<SectionHeader label="Research phase 01">Understanding where the experience was breaking down</SectionHeader>
 
-This created a structural tension: the platform was contractually required for compliance, but operationally secondary for execution.
+To understand what was driving user dissatisfaction, I examined the platform from four perspectives: what users were saying, how the
+product was structured, how it supported their daily responsibilities and how they actually interacted with it.
+
+Combining qualitative feedback with behavioral data allowed me to investigate where the experience was falling short.
+
+<VisualCard label="01 / Affinity mapping" title="Three recurring frustrations emerged from user feedback">
+
+I began by synthesizing existing NPS feedback and internal user comments through affinity mapping. Grouping responses into common
+themes revealed three recurring areas of frustration across field teams.
 
 <ImageFrame
-  src="/images/case-studies/m360_research/venndiagram.png"
-  alt="Venn diagram showing structural tension between compliance requirements and operational execution"
-  width={1600}
-  height={868}
+  src="/images/case-studies/m360_research/affinity-clusters-light.png"
+  srcDark="/images/case-studies/m360_research/affinity-clusters-dark.png"
+  alt="Anonymized affinity map with three clusters of representative user feedback: poor usability, navigation complexity and delayed updates"
+  width={2112}
+  height={2050}
+  maxWidth={760}
   centered
   minimal
-  className="!mt-4 !mb-6"
+  className="!-mt-10 !-mb-8 sm:!-mt-12 sm:!-mb-14"
 />
 
-Trust futher deteriorated due to delayed updates and reporting lag. Field data surfaced days after submission, causing managers and support roles to rely on manual interpretation 
-and secondary communication. Reps frequently deferred to team leads or upper management for direction rather than relying on the tool itself. 
+</VisualCard>
 
-As one sales representative noted:
+<VisualCard label="02 / Site mapping" title="Essential tasks were buried within a complex navigation structure">
 
-<Quote>I mainly use it as a launching point to get into accounts.</Quote>
+To understand how the platform's structure contributed to these frustrations, I mapped its existing information architecture.
 
-And from a leadership perspective:
+<div className="not-prose mt-10">
+  <p className="font-display text-xl font-bold leading-snug tracking-[-0.02em] text-foreground sm:text-2xl">Everyday tasks were <span className="text-[hsl(var(--section-accent))]">5–6 clicks</span> away</p>
+  <p className="mt-2 text-base leading-relaxed text-muted-foreground">From the landing page, reps had to navigate through multiple layers to access the core tasks and information needed for their selling day.</p>
+</div>
 
-<Quote>My sales team is not so hot on it. They see it as an extra step between them and selling the account.</Quote>
+<div className="mx-auto -mb-10 mt-4 max-w-[700px] [mask-image:linear-gradient(to_right,transparent,#000_8%,#000_92%,transparent)] sm:-mb-12">
+<ImageFrame
+  src="/images/case-studies/m360_research/sitemap-path-light.png"
+  srcDark="/images/case-studies/m360_research/sitemap-path-dark-2.png"
+  alt="Anonymized, tilted site map highlighting the path from login through Tools, Accounts, Today's Visits and an account to Overview, where objectives live, and Surveys, surrounded by placeholder screens"
+  width={1500}
+  height={1530}
+  minimal
+  className="!my-0 [&>div]:!rounded-none [&_img]:!my-0"
+/>
+</div>
 
-To compensate, teams created workarounds, manually tracking objectives, visits, and surveys outside the system. Supporting materials were often rebuilt locally to avoid 
-friction. Instead of enabling execution, the platform had become an administrative layer. 
+</VisualCard>
 
-The core issue was not a lack of features. It was a **misalignment** between product structure and real-world workflow. 
+<SubsectionHeader label="03 / User interviews">Field teams had developed their own ways of getting work done</SubsectionHeader>
 
-## Research Strategy
+I conducted 30+ interviews and contextual inquiries with field representatives and team leads to understand how the platform fit into
+their daily routines, where they experienced frustration and what they felt was missing.
 
-I approached the investigation using a layered, mixed-methods strategy to identify both behavioral and systemic pain pints, triangulating 
-insights across qualitative and quantitative sources.
+Conversations revealed that field teams frequently relied on external tools, manual tracking and direction from leadership to complete
+their responsibilities. Delayed reporting further complicated their workflows, with submitted field data sometimes taking days to become
+available to managers.
 
-### Affinity Mapping
+<QuoteGrid>
+  <Quote variant="card" author="Sales Representative">I mainly use it as <Highlight>a launching point to get into accounts</Highlight>.</Quote>
+  <Quote variant="card" author="Field Leadership">My sales team is not so hot on it. They see it as <Highlight>an extra step between them and selling the account</Highlight>.</Quote>
+</QuoteGrid>
 
-I synthesized NPS feedback and internal input, revealing that users experienced low adoption, delayed updates for complaince-tracked items, long load times, and limited task 
-guidance. Patterns suggested that platform complexity and performance issues were pervasive and across field workflows.
+Users consistently expressed a need for clearer task guidance, centralized objective tracking and easier access to information relevant
+to their accounts.
 
-### Site Mapping
+<SubsectionHeader label="04 / Click path analysis">Platform features saw little to no engagement</SubsectionHeader>
 
-This helped clarify the structural problem. The application architecture was cluttered and required excessive clicks to access critical workflows, including task 
-management, survey completion, and compliance tracking, amplifying user frustration.
+To investigate whether the behaviors described during interviews were reflected in actual usage, I analyzed how users navigated through
+the application.
 
-### User interviews
+Activity was heavily concentrated around a small group of features, including account lists, accounts, visits and surveys. The majority
+of the platform received minimal engagement.
 
-Interviews with 30 participants across field and team leadership roles deepened our understanding of user needs. Key pain points centered on minimizing extraneous features, 
-centralizing task and objective tracking, and streamlining guidance to create a more seamless experience.
+<UsageGrid />
 
-### Click Path Analysis
+<Statement label="The Discovery" heading>Field teams were required to use a platform they didn't rely on</Statement>
 
-Validated behavioral patterns. Users primarily navigated between core account views, while roughly 90% of other features went largely unused. This 
-confirmed that low-value areas created friction and adoption gaps.
+Together, these findings revealed a deeper disconnect between the platform and the realities of working in the field.
 
-### JTBD Workshops
+Representatives frequently entered the application to record required activities before switching to other tools to manage their day.
+Complex navigation, delayed information and fragmented workflows reinforced their reliance on alternative solutions.
 
-With 100+ participants quantified gaps between satisfaction and importance, highlighting workflow deficiencies in planning, goal preparation, execution, 
-and post-activity review.
+The platform had become an administrative step in their workflow, offering limited value in helping them accomplish the work itself.
 
-### Prototype Testing
+While the initial research revealed where the experience was breaking down, it raised another question.
 
-Utilizing Figma and Lysnna helped provide early validation. Redesigned dashboards and task-tracking screens scored highly in satisfaction, with most users able to quickly 
-identify incomplete objectives and missing items, and most noting significant improvement over the previous workflow.
+<PullStatement label="Research question">Which of these problems had the greatest impact on a field representative's ability to do their job?</PullStatement>
 
-<Quote>This redesign encapsulates the changes needed to optimize task management. Including performance metrics and account insights is a welcomed addition that could help teams 
-immediately by providing actionable information for each account. - Field User</Quote>
+<SectionHeader label="Research phase 02">Understanding the journey from planning to execution</SectionHeader>
 
-By layering quantitative data, qualitative synthesis, and early prototype validation, I was able to identify precise workflow failures, confirm user behavior patterns, and prioritize 
-interventions that would meaningfully improve adoption, efficiency, and data reliability.
+The initial research showed where the experience was falling short, but not where to invest first. To find out, I facilitated
+Jobs-to-be-Done (JTBD) workshops with 100+ participants across the organization, from regional teams who planned objectives to the
+sales representatives who carried them out in the field.
 
-## Insights
+<SubsectionHeader label="05 / Importance vs. satisfaction">Measuring the gap between what mattered and what worked</SubsectionHeader>
 
-<OutcomeCardGrid columns={3}>
-  <OutcomeCard
-    metric="01"
-    title="Quantified Workflow Gaps"
-    description="The largest gaps between importance and satisfaction were in route planning, task execution, and post-activity review, clearly highlighting where the platform fails to support 
-    field workflows and providing actionable priorities for improvement."
-  />
-  <OutcomeCard
-    metric="02"
-    title="Core Feature Focus & Adoption"
-    description="Users focus almost entirely on a few essential areas while most features remain unused, leading to workarounds and reliance on other tools. Adoption is strongly tied to perceived 
-    value and alignment with critical workflows."
-  />
-  <OutcomeCard
-    metric="03"
-    title="Trust & Data Reliability Gaps"
-    description="Delays in updates and reporting create distrust, forcing users to rely on supervisors or manual tracking. This systemic issue reduces efficiency and accountability across teams."
-  />
-</OutcomeCardGrid>
+Participants rated each job tied to their role on two questions: how important it was to doing their role well, and how satisfied they
+were with their current ability to do it. Jobs that were highly important but poorly supported showed where improvements would add the
+most value.
 
-## Learnings
+<SubsectionHeader label="06 / Findings">Four stages of the sales process showed the largest gaps</SubsectionHeader>
 
-### What Worked Well
+Pre-route planning, goal preparation, execution and post-route wrap-up showed the largest gaps between importance and satisfaction,
+spanning reps' work from before their first visit to after their last.
 
-The multi-method research approach effectively uncovered critical workflow gaps, adoption patterns, and trust issues. By combining qualitative insights, click-path analysis, and JTBD validation, 
-I synthesized a clear picture of user needs and priorities, providing a strong foundation for actionable recommendations. Early prototype testing further validated design directions and aligned improvements 
-with real user behavior, reinforcing the value of iterative, evidence-driven research.
+<GapFocusMap />
 
-### What I'd Do Differently
+<SectionHeader label="The opportunity">Reps needed guidance, not more features</SectionHeader>
 
-I would focus on building ongoing trust with users by maintaining continuous engagement throughout the project. Regular check-ins and feedback sessions would ensure that research not only addresses business 
-priorities but also genuinely supports the field teams, creating stronger alignment and richer insights over time.
+Across all four stages, the gaps shared a common thread. Reps lacked a clear picture of what to prioritize, what was expected of them
+and what was still left to do. The platform recorded their activity, but it didn't guide it.
 
-### Key Takeaway
+Rather than adding more to an already crowded platform, the opportunity was to shape the experience around the rep's day, so they had
+the right information at each stage.
 
-Research doesn't just validate assumptions; it challenges them. The gap between what we thought users needed and what they needed was significant. This project reinforced the importance of talking to 
-users early and often, and using data to drive decisions rather than intuition alone.
+<Statement label="How might we">
+  How might we help field representatives understand what to prioritize, what to accomplish and what's left to do throughout their day?
+</Statement>
+
+<SectionHeader label="Recommendations">Translating the research into product priorities</SectionHeader>
+
+Based on these findings, I recommended three priorities for the product team, each addressing a stage of the rep's day.
+
+<PriorityCards items={[
+  { label: "Before a visit", title: "Bring priorities and objectives to the start of the day", text: "Surface each rep's accounts, objectives and priorities up front, instead of several steps deep inside individual accounts." },
+  { label: "During a visit", title: "Guide execution at the account", text: "Make what's required for each objective clear while reps are in the store, so they know what a completed visit looks like." },
+  { label: "After a visit", title: "Make progress and remaining work visible", text: "Show what's been completed and what's still outstanding after each visit and at the end of the route, so reps don't have to rely on team leads for updates." },
+]} />
+
+<SectionHeader label="Final thoughts">Required usage can hide a product's biggest problems</SectionHeader>
+
+Because field teams were required to use the platform, activity data alone made it look adopted. It was only by pairing that data with
+interviews and workshops that the real story surfaced: reps logged in to meet requirements, then did their actual work elsewhere.
+
+<SubsectionHeader label="What worked">Layering methods turned complaints into priorities</SubsectionHeader>
+
+Each method answered a different question. Feedback showed what frustrated users, the site map and click paths showed why, interviews
+revealed how teams worked around the platform, and the JTBD workshops showed which gaps mattered most. Together, they gave the product
+team a clear place to start.
+
+<SubsectionHeader label="What I'd do differently">Stay closer to field teams throughout the project</SubsectionHeader>
+
+I'd build in regular check-ins with field teams beyond the research phase. Ongoing engagement would have built more trust with reps and
+kept the work grounded in their day as priorities shifted.

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
+import { Bricolage_Grotesque, Inter } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
 import { Header } from "@/components/layout/Header";
@@ -7,24 +7,17 @@ import { Footer } from "@/components/layout/Footer";
 import { Analytics } from "@/lib/analytics";
 import { getPersonJsonLd, getPortfolioJsonLd } from "@/lib/json-ld";
 
-const geist = Geist({
+// Body and UI text
+const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-geist",
+  variable: "--font-inter",
   display: "swap",
 });
 
-const geistMono = Geist_Mono({
+// Headings, display text and quotes
+const bricolage = Bricolage_Grotesque({
   subsets: ["latin"],
-  variable: "--font-geist-mono",
-  display: "swap",
-});
-
-// Used sparingly, in italic, to emphasize a phrase within a heading
-const instrumentSerif = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
-  variable: "--font-instrument-serif",
+  variable: "--font-bricolage",
   display: "swap",
 });
 
@@ -96,7 +89,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geist.variable} ${geistMono.variable} ${instrumentSerif.variable}`}
+      className={`${inter.variable} ${bricolage.variable}`}
       suppressHydrationWarning
     >
       <head>

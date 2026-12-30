@@ -20,8 +20,12 @@ const themeColors: Record<string, { light: string; dark: string }> = {
     dark: "hsl(36 92% 66%)",  // #F8B859 - marigold
   },
   "fop-user-research": {
-    light: "hsl(209 54% 42%)",  // #326EA5 - blue
-    dark: "hsl(210 63% 63%)",   // #64A0DC - blue dark
+    light: "hsl(340 50% 43%)", // #A3365A - deep rose
+    dark: "hsl(342 77% 78%)",  // #F29AB5 - rose dark
+  },
+  "m360-image-capture": {
+    light: "hsl(340 50% 43%)", // #A3365A - deep rose
+    dark: "hsl(342 77% 78%)",  // #F29AB5 - rose dark
   },
 };
 

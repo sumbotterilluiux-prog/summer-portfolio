@@ -43,7 +43,7 @@ export function BeforeAfter({
 
   const group = (label: "Before" | "After", items: BeforeAfterScreen[], offset: number) => (
     <div className="min-w-0">
-      <p className="mb-3 font-mono text-xs uppercase tracking-wider text-muted-foreground">
+      <p className="mb-3 text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">
         {label}
       </p>
       <div

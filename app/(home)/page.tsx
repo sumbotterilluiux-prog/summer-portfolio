@@ -18,7 +18,7 @@ export default async function Home() {
             <span className="block text-2xl font-normal tracking-[-0.02em] sm:text-3xl lg:text-4xl">
               Hi, I&apos;m Summer, a
             </span>
-            <span className="mt-1 block font-serif text-6xl italic leading-[1] tracking-[-0.02em] sm:text-7xl lg:text-8xl">
+            <span className="mt-1 block font-display text-6xl font-bold leading-[1] tracking-[-0.02em] sm:text-7xl lg:text-8xl">
               Product Designer<span className="text-primary">.</span>
             </span>
           </h1>
@@ -48,7 +48,7 @@ export default async function Home() {
               <span className="block text-2xl font-normal tracking-[-0.02em] sm:text-3xl lg:text-4xl">
                 A closer look at my
               </span>
-              <span className="mt-1 block font-serif text-5xl italic leading-[1] tracking-[-0.02em] sm:text-6xl lg:text-7xl">
+              <span className="mt-1 block font-display text-5xl font-bold leading-[1] tracking-[-0.02em] sm:text-6xl lg:text-7xl">
                 Recent Work<span className="text-primary">.</span>
               </span>
             </h2>

@@ -69,24 +69,30 @@ export function CaseStudyDeck({ caseStudies }: CaseStudyDeckProps) {
             className="group grid origin-top grid-cols-1 items-center gap-6 rounded-3xl border border-border bg-secondary p-5 shadow-[0_-12px_40px_-24px_hsl(var(--foreground)/0.35)] [--p:0] [filter:brightness(calc(1-var(--p)*0.12))] [transform:scale(calc(1-var(--p)*0.05))] sm:p-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] md:gap-10"
           >
             <div className="flex min-w-0 flex-col gap-3">
-              <p className="font-mono text-xs uppercase tracking-wider text-muted-foreground">
+              <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">
                 {caseStudy.domain}
               </p>
-              <h2 className="text-balance text-2xl font-medium leading-tight tracking-[-0.025em] transition-colors group-hover:text-primary sm:text-3xl">
+              <h2 className="text-balance text-2xl font-bold leading-tight tracking-[-0.025em] transition-colors group-hover:text-primary sm:text-3xl">
                 {caseStudy.title}
               </h2>
               <p className="line-clamp-3 text-muted-foreground">{caseStudy.excerpt}</p>
-              <dl className="mt-2 grid grid-cols-2 gap-4 border-t border-border pt-4 text-sm">
+              <dl className="mt-2 grid grid-cols-2 gap-4 border-t border-border pt-4 text-sm sm:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)_minmax(0,0.8fr)] sm:gap-x-6">
                 <div>
-                  <dt className="font-mono text-xs uppercase tracking-wider text-muted-foreground">Role</dt>
+                  <dt className="text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">Role</dt>
                   <dd className="mt-0.5">{caseStudy.role}</dd>
                 </div>
                 <div>
-                  <dt className="font-mono text-xs uppercase tracking-wider text-muted-foreground">Timeline</dt>
+                  <dt className="text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">Timeline</dt>
                   <dd className="mt-0.5">{caseStudy.timeframe}</dd>
                 </div>
-                <div className="col-span-2">
-                  <dt className="font-mono text-xs uppercase tracking-wider text-muted-foreground">Impact</dt>
+                {caseStudy.year && (
+                  <div>
+                    <dt className="text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">Year</dt>
+                    <dd className="mt-0.5">{caseStudy.year}</dd>
+                  </div>
+                )}
+                <div className="col-span-full">
+                  <dt className="text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">Impact</dt>
                   <dd className="mt-0.5 font-medium">{caseStudy.impact}</dd>
                 </div>
               </dl>

@@ -49,7 +49,7 @@ export function MobileGifShowcase({ items }: MobileGifShowcaseProps) {
 
             {/* Title and optional description */}
             <div className="mt-4 text-center">
-              <h4 className="text-base font-medium text-foreground">
+              <h4 className="text-base font-semibold text-foreground">
                 {item.title}
               </h4>
               {item.description && (

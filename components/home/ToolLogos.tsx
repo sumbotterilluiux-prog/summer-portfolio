@@ -38,7 +38,7 @@ function ToolMark({
 
 /** "Currently with" (company) and "Vibecoding with" (Claude, Cursor) strip under the hero. */
 export function ToolLogos() {
-  const label = "font-mono text-xs uppercase tracking-wider text-muted-foreground";
+  const label = "text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground";
 
   return (
     <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-6">
