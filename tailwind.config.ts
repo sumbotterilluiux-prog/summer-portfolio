@@ -5,6 +5,7 @@ const config: Config = {
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./content/**/*.mdx",
   ],
   darkMode: "class",
   theme: {
@@ -43,9 +44,8 @@ const config: Config = {
         ring: "hsl(var(--ring))",
       },
       fontFamily: {
-        sans: ["var(--font-geist)", "system-ui", "sans-serif"],
-        serif: ["var(--font-instrument-serif)", "Georgia", "serif"],
-        mono: ["var(--font-geist-mono)", "ui-monospace", "monospace"],
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        display: ["var(--font-bricolage)", "var(--font-inter)", "system-ui", "sans-serif"],
       },
       typography: {
         DEFAULT: {
@@ -64,26 +64,26 @@ const config: Config = {
             },
             h1: {
               color: "hsl(var(--foreground))",
-              fontWeight: "500",
+              fontWeight: "700",
               letterSpacing: "-0.03em",
             },
             h2: {
               color: "hsl(var(--foreground))",
-              fontWeight: "500",
+              fontWeight: "700",
               letterSpacing: "-0.02em",
               marginTop: "2.5em",
               marginBottom: "1em",
             },
             h3: {
               color: "hsl(var(--foreground))",
-              fontWeight: "500",
+              fontWeight: "700",
               letterSpacing: "-0.015em",
               marginTop: "2em",
               marginBottom: "0.75em",
             },
             h4: {
               color: "hsl(var(--foreground))",
-              fontWeight: "500",
+              fontWeight: "600",
             },
             strong: {
               color: "hsl(var(--foreground))",
@@ -94,7 +94,7 @@ const config: Config = {
             },
             blockquote: {
               color: "hsl(var(--foreground))",
-              fontFamily: "var(--font-instrument-serif), Georgia, serif",
+              fontFamily: "var(--font-bricolage), system-ui, sans-serif",
               fontSize: "1.5em",
               fontWeight: "400",
               lineHeight: "1.3",

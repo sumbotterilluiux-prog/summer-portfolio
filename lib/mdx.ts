@@ -12,11 +12,15 @@ export interface CaseStudyFrontmatter {
   company?: string;
   role: string;
   timeframe: string;
+  /** Year the project took place, shown on cards and in the case study header. */
+  year?: string;
   team?: string;
   tags: string[];
   impact: string;
   excerpt: string;
   confidential: boolean;
+  /** Optional short replacement for the default confidentiality note. */
+  confidentialNote?: string;
   featured: boolean;
   hidden?: boolean;
   date: string;
