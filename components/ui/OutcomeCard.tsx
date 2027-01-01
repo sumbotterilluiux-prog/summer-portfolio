@@ -20,9 +20,9 @@ const themeColors: Record<string, { light: string; dark: string }> = {
     light: "hsl(340 50% 43%)", // #A3365A - deep rose
     dark: "hsl(342 77% 78%)",  // #F29AB5 - rose dark
   },
-  "m360-image-capture": {
-    light: "hsl(340 50% 43%)", // #A3365A - deep rose
-    dark: "hsl(342 77% 78%)",  // #F29AB5 - rose dark
+  "image-capture-recognition": {
+    light: "hsl(202 80% 30%)", // #0F5D8A - deep sky
+    dark: "hsl(202 75% 72%)",  // #82C6ED - sky dark
   },
 };
 

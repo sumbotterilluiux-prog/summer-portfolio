@@ -94,7 +94,7 @@ You need to create or update 3 case studies. For each one:
 - [ ] Impact and outcomes
 - [ ] Lessons learned
 
-### Case Study 2: M360 Image Capture
+### Case Study 2: Bringing image recognition into the field sales experience
 
 **What to update:**
 - [ ] Feature name and description

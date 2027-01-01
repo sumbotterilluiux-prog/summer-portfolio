@@ -33,3 +33,33 @@ export function MetricBadge({
     </div>
   );
 }
+
+/**
+ * Headline results as stacked cards. Wrap the metric in **asterisks** to show it in the accent color.
+ */
+export function OutcomeStats({
+  items,
+}: {
+  items: { title: string; description: string }[];
+}) {
+  return (
+    <dl className="not-prose mb-12 mt-6 flex flex-col gap-5">
+      {items.map((item) => (
+        <div key={item.title} className="rounded-[2rem] border border-border bg-secondary p-7 sm:px-10 sm:py-9">
+          <dt className="text-pretty font-display text-2xl font-bold leading-snug tracking-[-0.02em] text-foreground sm:text-[1.75rem]">
+            {item.title.split("**").map((part, i) =>
+              i % 2 ? (
+                <span key={i} className="text-[hsl(var(--section-accent,var(--primary)))]">
+                  {part}
+                </span>
+              ) : (
+                part
+              )
+            )}
+          </dt>
+          <dd className="mt-3 text-pretty text-base leading-relaxed text-muted-foreground">{item.description}</dd>
+        </div>
+      ))}
+    </dl>
+  );
+}

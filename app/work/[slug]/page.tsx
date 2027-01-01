@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { getCaseStudies, getCaseStudyBySlug } from "@/lib/mdx";
+import { DomainLabel } from "@/components/ui/DomainLabel";
 import { Callout } from "@/components/ui/Callout";
 import { Quote, QuoteGrid, Highlight } from "@/components/ui/Quote";
 import { ImageFrame } from "@/components/ui/ImageFrame";
@@ -21,12 +22,16 @@ import { MobileGifShowcase } from "@/components/ui/MobileGifShowcase";
 import { ImageGrid } from "@/components/ui/ImageGrid";
 import { BeforeAfter } from "@/components/ui/BeforeAfter";
 import { SectionHeader, SubsectionHeader, Statement, PullStatement } from "@/components/ui/SectionHeader";
-import { StatGrid } from "@/components/ui/MetricBadge";
+import { StatGrid, OutcomeStats } from "@/components/ui/MetricBadge";
 import { DayFlow } from "@/components/ui/DayFlow";
 import { UsageGrid } from "@/components/ui/UsageGrid";
 import { GapFocusMap } from "@/components/ui/GapFocusMap";
 import { PriorityCards } from "@/components/ui/PriorityCards";
 import { VisualCard } from "@/components/ui/VisualCard";
+import { AisleComparison } from "@/components/ui/AisleComparison";
+import { CaptureComparison } from "@/components/ui/CaptureComparison";
+import { CaptureHero } from "@/components/ui/CaptureHero";
+import { ResultsScreen } from "@/components/ui/ResultsScreen";
 
 const components = {
   Callout,
@@ -52,11 +57,15 @@ const components = {
   Statement,
   PullStatement,
   StatGrid,
+  OutcomeStats,
   DayFlow,
   UsageGrid,
   GapFocusMap,
   PriorityCards,
   VisualCard,
+  AisleComparison,
+  CaptureComparison,
+  ResultsScreen,
 };
 
 // Each case study's accent color, used by section labels and quote highlights
@@ -65,7 +74,7 @@ const sectionAccentVars: Record<string, string> = {
   "sustainable-trades": "--case-accent-sustainable",
   "najaa": "--case-accent-najaa",
   "fop-user-research": "--case-accent-m360",
-  "m360-image-capture": "--case-accent-m360",
+  "image-capture-recognition": "--case-accent-image-capture",
 };
 
 function sectionAccentVar(slug: string) {
@@ -138,7 +147,7 @@ export default async function CaseStudyPage({
           {/* Header */}
           <header className="mb-12">
             <p className="mt-12 text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">
-              {caseStudy.domain}
+              <DomainLabel>{caseStudy.domain}</DomainLabel>
             </p>
             <h1 className="mt-4 text-pretty text-4xl font-bold leading-[1.05] tracking-[-0.035em] sm:text-5xl lg:text-6xl">
               {caseStudy.title}
@@ -151,6 +160,13 @@ export default async function CaseStudyPage({
             {!caseStudy.confidential && (caseStudy.slug === "orchid-b" || caseStudy.slug === "sustainable-trades" || caseStudy.slug === "najaa") && (
               <div className="mt-12">
                 <CaseStudyHero slug={caseStudy.slug} />
+              </div>
+            )}
+
+            {/* Illustrated hero: abstract, so it is safe on a confidential case study */}
+            {caseStudy.slug === "image-capture-recognition" && (
+              <div className="mt-12">
+                <CaptureHero />
               </div>
             )}
 

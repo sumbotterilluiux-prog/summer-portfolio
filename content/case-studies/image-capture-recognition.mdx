@@ -1,0 +1,137 @@
+---
+title: "Bringing image recognition into the field sales experience"
+slug: "image-capture-recognition"
+domain: "iPadOS & iOS Field Operations App"
+company: "Anheuser-Busch"
+role: "Product Designer"
+timeframe: "6 months"
+year: "2024"
+impact: "Went from 3 apps to 2 per store visit and contributed to a 15-point NPS increase"
+excerpt: "Designed a native photo capture and results experience that replaced a third-party app, so field reps could document and review their work in one place."
+confidential: true
+confidentialNote: "Product screens have been omitted, and some names and details have been generalized to protect confidential information."
+featured: false
+date: "2024-09-20"
+thumbnail: "/images/case-studies/image_capture/image-capture-thumbnail-overlay-4x3.png"
+---
+
+<SectionHeader label="Background">Doing the work was only half the job</SectionHeader>
+
+For field sales reps, completing an objective was only part of the job. They also had to prove it.
+
+Whether setting up a product display or confirming product availability, reps documented their work through photo-based surveys. Image
+recognition then identified the products in each photo and verified whether they met the store’s objectives.
+
+But this entire process lived in a third-party app, forcing reps to switch between tools during a single store visit.
+
+I designed the end-to-end experience that brought image recognition into the field sales app, allowing reps to capture photos, submit
+surveys, and review results alongside the rest of their daily work.
+
+<SectionHeader label="The challenge">A routine store visit took three apps</SectionHeader>
+
+Switching apps to complete a photo survey was just one part of a much larger frustration.
+
+During a typical store visit, reps checked their objectives in the field sales app, switched to a second app to complete surveys, and
+opened a third to record inventory and place orders. At the next store, the cycle started all over again.
+
+With the field sales app’s NPS in the negative, improving rep satisfaction had become a top business priority. Feedback revealed
+frustrations with both the experience itself and how often reps had to leave the app to get their work done.
+
+One request surfaced repeatedly. Reps wanted to document their work and review their results in the same place they were already
+checking their objectives.
+
+<Statement label="How might we" tone="marigold">
+  Bring photo surveys and recognition results into the same experience reps already use to manage their objectives?
+</Statement>
+
+<SectionHeader label="Design approach">Bringing the survey experience into the field sales app</SectionHeader>
+
+Capturing and verifying happened at two different points in the process, so I designed them as two connected experiences.
+
+- **Image Capture:** photographing displays and cooler doors as part of a required survey.
+- **Image Recognition Results:** reviewing the products identified in each photo after the survey was submitted.
+
+<DayFlow
+  steps={[
+    { label: "Capture", text: "Take photos for each survey" },
+    { label: "Submit", text: "Send the completed survey" },
+    { label: "Recognize & Review", text: "Products are identified and reviewed by sales reps" },
+  ]}
+/>
+
+<SectionHeader label="Image capture">Designing around the realities of a store visit</SectionHeader>
+
+Depending on the store layout, photographing a cooler door could take a single photo or several.
+
+In wider aisles, reps could step back far enough to capture an entire door. In smaller stores, limited space required them to photograph
+it in sections. Differences in cooler dimensions and camera framing across iPhones and iPads added another layer of complexity.
+
+<AisleComparison />
+
+<SubsectionHeader>Designing a more flexible way to capture</SubsectionHeader>
+
+Initial ideas focused on staying with something reps were already familiar with: the 3×3 capture grid in the current third-party app. It
+required them to photograph the center of the door first, then work their way around the remaining sections.
+
+While familiar, this approach offered little flexibility for capturing tall, narrow cooler doors.
+
+I proposed a guided overlay that retained a semi-transparent portion of the previous photo in the viewfinder. This gave reps a visual
+reference for aligning their next shot, helping prevent gaps and misalignment without requiring a predefined capture sequence.
+
+<CaptureComparison />
+
+<SubsectionHeader>Putting the guided overlay to the test</SubsectionHeader>
+
+Familiarity was one of the strongest arguments for keeping the existing grid, so I wanted to understand how reps would respond to a
+different approach.
+
+Through remote, moderated prototype walkthroughs, I found that **reps preferred the guided overlay to the stitching experience they were
+accustomed to**.
+
+Their feedback, combined with the flexibility the overlay offered across different store environments, helped me gain stakeholder support
+and move the design into production.
+
+<VisualCard label="Image recognition results" title="Helping reps review what was recognized">
+
+Once their survey was submitted and processed, reps could review the results directly within the field sales app.
+
+I carried the same design approach and visual patterns from image capture into the results experience. For the initial release, I kept the
+interface focused on the essentials, allowing reps to review their submitted photos alongside recognized products, their names and
+placements.
+
+<ResultsScreen />
+
+</VisualCard>
+
+<SectionHeader label="The impact" />
+
+<OutcomeStats
+  items={[
+    {
+      title: "Reps went from **3 apps to 2** during a typical store visit",
+      description: "Reps no longer had to switch to a separate app to document and verify their work.",
+    },
+    {
+      title: "Platform NPS increased **15 points** from 2024 to 2025",
+      description: "The increase brought platform NPS out of negative territory. Many things influence that score, and removing one of reps’ most common frustrations contributed to the improvement.",
+    },
+    {
+      title: "The **third-party app was retired**, meeting a long-term business goal",
+      description: "Bringing image capture and recognition results in-house also eliminated the licensing costs tied to these capabilities.",
+    },
+  ]}
+/>
+
+<SectionHeader label="Reflections" />
+
+<SubsectionHeader>What I’m most proud of</SubsectionHeader>
+
+I’m most proud of making a complex workflow feel intuitive. The project came with technical requirements, the physical challenges of working
+in a store, and a limited design timeline. Even with those constraints, we delivered a new capture experience that reps could adopt without
+disrupting their existing workflows.
+
+<SubsectionHeader>What I’d do differently</SubsectionHeader>
+
+With more time, I would have conducted usability testing in actual store environments. The remote walkthroughs gave me useful feedback on
+the prototype, but observing reps in stores would have helped me understand how the experience held up under real working conditions,
+including how they handled their devices in limited space.
