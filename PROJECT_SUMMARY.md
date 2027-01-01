@@ -25,7 +25,7 @@ A production-ready, recruiter-friendly portfolio website for Summer Botterill, a
 ### Case Studies (2 MDX files)
 
 1. **M360 Sales Capability User Research** - B2B CRM research identifying 80% feature underutilization
-2. **M360 Image Capture & IRIS Integration** - Feature launch with +20 NPS improvement
+2. **Bringing image recognition into the field sales experience** - In-store photo capture and image recognition results
 
 Each case study includes:
 - Structured sections (Summary, Role, Outcomes, Process, Design Decisions, Collaboration, Learnings)
@@ -124,7 +124,7 @@ summer-portfolio/
 ├── content/                      # MDX content
 │   └── case-studies/            # Case study MDX files
 │       ├── m360-user-research.mdx
-│       └── m360-image-capture.mdx
+│       └── image-capture-recognition.mdx
 ├── lib/                         # Utilities
 │   ├── mdx.ts                  # MDX parsing & data layer
 │   ├── json-ld.ts              # Structured data

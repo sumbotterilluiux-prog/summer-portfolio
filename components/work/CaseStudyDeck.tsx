@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { useReducedMotion } from "framer-motion";
+import { DomainLabel } from "@/components/ui/DomainLabel";
 import { CursorChip } from "@/components/ui/CursorChip";
 import { CaseStudyThumbnail } from "@/components/ui/CaseStudyThumbnail";
 import { CaseStudy } from "@/lib/mdx";
@@ -70,7 +71,7 @@ export function CaseStudyDeck({ caseStudies }: CaseStudyDeckProps) {
           >
             <div className="flex min-w-0 flex-col gap-3">
               <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted-foreground">
-                {caseStudy.domain}
+                <DomainLabel>{caseStudy.domain}</DomainLabel>
               </p>
               <h2 className="text-balance text-2xl font-bold leading-tight tracking-[-0.025em] transition-colors group-hover:text-primary sm:text-3xl">
                 {caseStudy.title}

@@ -38,10 +38,14 @@
     --case-accent-najaa: 36 92% 30%;          /* #935B06 - deep marigold, text-safe light mode */
     --case-secondary-najaa: 36 92% 66%;       /* #F8B859 - marigold (mockups, progress bar) */
 
-    /* M360 theme - deep rose (shared by both M360 case studies) */
+    /* Field operations research theme - deep rose */
     --case-accent-m360: 340 50% 43%;          /* #A3365A - deep rose, text-safe light mode */
     --case-secondary-m360: 342 67% 69%;       /* #E57D9C - rose (mockups) */
     --case-highlight-m360: 341 74% 92%;       /* #FADDE6 - rose tint */
+
+    /* Image Capture theme - sky */
+    --case-accent-image-capture: 202 80% 30%;  /* #0F5D8A - deep sky, text-safe light mode */
+    --marigold-band: 38 88% 91%;               /* #FCEFD4 - soft marigold band */
 
     /* Homepage hero */
     --highlight: 220 70% 89%;          /* soft blue chip behind key phrases */
@@ -87,6 +91,9 @@
     --case-accent-m360: 342 77% 78%;          /* #F29AB5 - rose, text-safe dark mode */
     --case-secondary-m360: 342 67% 69%;       /* #E57D9C - rose (mockups) */
     --case-highlight-m360: 341 74% 92%;       /* #FADDE6 - rose tint */
+
+    --case-accent-image-capture: 202 75% 72%;  /* #82C6ED - sky, text-safe dark mode */
+    --marigold-band: 36 45% 15%;               /* #38290F - soft marigold band, dark */
 
     --highlight: 222 50% 26%;
     --grid-alpha: 0.022;
