@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useTheme } from "./ThemeProvider";
 import { motion, useReducedMotion } from "framer-motion";
@@ -34,11 +33,27 @@ export function Header() {
         aria-label="Global"
       >
         <div className="flex shrink-0 lg:flex-1">
-          <Link href="/" className="group -m-1.5 flex items-center gap-2.5 p-1.5" aria-label="Summer Botterill, home">
-            <span className="relative block h-8 w-8 overflow-hidden rounded-lg transition-[transform,border-radius] duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:-rotate-[8deg] group-hover:scale-105 group-hover:rounded-full motion-reduce:transition-none">
-              <Image src="/images/logo_light.png" alt="" width={32} height={32} priority className="dark:hidden" />
-              <Image src="/images/logo_dark.png" alt="" width={32} height={32} priority className="hidden dark:block" />
-            </span>
+          {/* Matches the theme toggle on the right */}
+          <Link
+            href="/"
+            className="rounded-full border border-border p-2 transition-colors hover:bg-secondary"
+            aria-label="Home"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              strokeWidth={1.5}
+              stroke="currentColor"
+              aria-hidden="true"
+              className="h-4 w-4"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="m2.25 12 8.954-8.955a1.126 1.126 0 0 1 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"
+              />
+            </svg>
           </Link>
         </div>
         <div
